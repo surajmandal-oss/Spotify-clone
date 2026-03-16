@@ -1,0 +1,334 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #000000;
+  color: #ffffff;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7.3px;
+  margin-bottom: 5px;
+  box-sizing: border-box;
+  height: 40px;
+}
+.head-left {
+  display: flex;
+  gap: 1.5vw;
+  width: 48vw;
+  justify-content: flex-start;
+  align-items: center;
+}
+.logo img {
+  width: 3vw;
+}
+.home {
+  background-color: #1f1f1f;
+  padding: 1.1vw;
+  border-radius: 50%;
+  height: 40px;
+  width: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.home img {
+  width: 3vw;
+}
+.searchBaar {
+  width: 36vw;
+  position: relative;
+}
+.searchBaar img {
+  width: 2.6vw;
+  position: absolute;
+  top: 10px;
+  left: 11px;
+}
+.searchBaar input {
+  padding: 1.4vw 1.4vw 1.4vw 5vw;
+  width: 100%;
+  border-radius: 50px;
+  background-color: #1f1f1f;
+  color: #ffffff;
+  font-weight: 400;
+  border: none;
+}
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+.vertical-1 {
+  width: 0.9px;
+  height: 30px;
+  background-color: #b3b3b3;
+  position: absolute;
+  top: 11px;
+  right: 55px;
+}
+.svg {
+  filter: invert(1);
+  width: 2.5vw;
+  position: absolute;
+  top: 11px;
+  right: 15px;
+}
+.head-right {
+  display: flex;
+  gap: 2vw;
+  align-items: center;
+}
+.headText {
+  display: flex;
+  gap: 1.5vw;
+}
+.headText a {
+  text-decoration: none;
+  color: #b3b3b3;
+  font-weight: 700;
+  font-size: 1.2vw;
+}
+.vertical-2 {
+  width: 0.9px;
+  height: 25px;
+  background-color: #b3b3b3;
+  position: absolute;
+  top: 25px;
+  right: 350px;
+}
+.install {
+  display: flex;
+  align-items: center;
+  gap: 0.9vw;
+}
+.install img {
+  width: 1.2vw;
+}
+.install a {
+  text-decoration: none;
+  color: #b3b3b3;
+  font-size: 1.1vw;
+  font-weight: 700;
+}
+.buttons {
+  display: flex;
+  gap: 1.5vw;
+}
+.buttons button {
+  font-size: 1.1vw;
+  font-weight: 700;
+  color: #b3b3b3;
+  background: none;
+  border: none;
+}
+.buttons :nth-child(2) {
+  background-color: #ffffff;
+  padding: 1.2vw 2.3vw;
+  border-radius: 50px;
+  color: #000000;
+  font-size: 1.2vw;
+}
+
+.leftSection {
+  box-sizing: border-box;
+  background-color: rgba(28, 28, 28, 0.733);
+  width: 32.7vw;
+  height: calc(100% - 43.82px);
+  border-radius: 8px;
+  margin-left: 0.5vw;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5vw;
+  margin-bottom: 1vw;
+}
+.heading img {
+  width: 1.6vw;
+}
+.card {
+  height: 162px;
+  overflow-y: scroll;
+}
+.playlist {
+  background-color: #2d2c2c7d;
+  margin: 0.6vw;
+  padding: 1.7vw;
+  border-radius: 8px;
+  line-height: 2.2vw;
+}
+.playlist span {
+  font-size: 1.4vw;
+  font-weight: 700;
+}
+.playlist p {
+  font-size: 1.1vw;
+  font-weight: 400;
+}
+.create {
+  padding: 0.7vw 1.2vw;
+  color: #000000;
+  border-radius: 50px;
+  border: none;
+  font-weight: 700;
+  margin-top: 1.4vw;
+}
+ul {
+  display: flex;
+  list-style: none;
+  gap: 1.2vw;
+  flex-wrap: wrap;
+  padding: 3vw 3vw 0 3vw;
+}
+footer > ul > li a {
+  text-decoration: none;
+  color: rgba(179, 179, 179);
+  font-size: 0.9vw;
+  font-weight: 400;
+}
+.cookies {
+  font-size: 1vw;
+  font-weight: 400;
+  padding: 1.2vw 1.1vw 1.1vw 3vw;
+}
+.footerbtn {
+  display: flex;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #b3b3b3;
+  padding: 7px 14px;
+  border-radius: 50px;
+  align-items: center;
+  gap: 7px;
+  margin: 35px auto;
+}
+.footerbtn img {
+  width: 18px;
+}
+
+@media (max-width: 600px) {
+  .headText {
+    display: none;
+  }
+  .searchBaar input::placeholder {
+    color: transparent;
+  }
+  .searchBaar input {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+  }
+  .searchBaar img {
+    width: 15px;
+    position: absolute;
+    top: 8px;
+    left: 8px;
+  }
+  .vertical-1 {
+    display: none;
+  }
+  .svg {
+    display: none;
+  }
+  nav {
+    padding: 20px 15px;
+  }
+  .leftSection {
+    width: 46vw;
+  }
+  .heading {
+    padding: 3vw;
+  }
+  .heading h4 {
+    font-size: 2vw;
+  }
+  .heading img {
+    width: 2vw;
+  }
+  .vertical-2 {
+    display: none;
+  }
+  .home {
+    width: 37px;
+    height: 29px;
+    padding: 0;
+    margin-left: 10px;
+  }
+  .home img {
+    width: 20px;
+  }
+  .logo img {
+    width: 20px;
+  }
+  .head-right {
+    display: -webkit-inline-box;
+  }
+  .install img {
+    width: 8px;
+  }
+  .install a {
+    font-size: 7px;
+  }
+  .buttons {
+    gap: 10px;
+  }
+  .buttons button {
+    font-size: 7px;
+  }
+  .buttons :nth-child(2) {
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    color: #000000;
+    font-size: 7px;
+  }
+  .card {
+    height: 130px;
+  }
+  .playlist {
+    margin: 1vw;
+    padding: 3vw;
+    line-height: 7vw;
+  }
+  .playlist span {
+    font-size: 3vw;
+  }
+  .playlist p {
+    font-size: 2.2vw;
+  }
+  .create {
+    padding: 1.5vw 3vw;
+    font-size: 1.8vw;
+  }
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+  }
+  footer > ul > li a {
+    font-size: 2vw;
+  }
+  .cookies {
+    font-size: 2.5vw;
+    padding: 5vw 1.1vw 0 3vw;
+  }
+  .footerbtn {
+    padding: 5px 7px;
+    gap: 7px;
+    margin: 6vw 0 0 2vw;
+  }
+  .footerbtn img {
+    width: 10px;
+  }
+  .footerbtn span {
+    font-size: 7px;
+  }
+}
